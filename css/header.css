@@ -1,0 +1,42 @@
+.header {
+  padding: 0px 20px;
+  max-width: 1700px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #79bea8;
+}
+.header img {
+  height: 100px;
+  width: auto;
+  max-height: 100%;
+}
+.header-menu {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.header-menu a {
+  font-size: 1.125rem;
+  line-height: 1.3;
+  padding: 10px 20px;
+  text-decoration: none;
+  color: #396758;
+  display: block;
+}
+
+@media (max-width: 800px) {
+  .header {
+    flex-direction: column;
+    gap: 40px;
+    padding: 20px;
+  }
+
+  .header a {
+    background: #d8d7d7;
+    border-radius: 7px;
+  }
+}
